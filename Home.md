@@ -1,4 +1,4 @@
-Welcome to the VoteReach wiki!
-Jala: Main Page
-Owen: ???
-Aaron: Sign Up
+_# Welcome to the VoteReach wiki!_
+Jala: _Main Page_, 
+Owen: _???_, 
+Aaron: _Sign Up_
